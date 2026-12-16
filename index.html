@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>لوحة مؤشرات إدارة المخاطر 2026</title>
 <meta name="claude:search" content="لوحة مؤشرات تفاعلية لإدارة المخاطر واستمرارية الأعمال لعام 2026م، بقائمة جانبية للتنقل بين اللوحة العامة والمؤشرات وسجل المخاطر والاستمرارية والتوعية. بطاقات مستديرة بخلفية رمادية ولون أخضر رسمي ووضع ليلي، تشبه تطبيقات إدارة المشاريع.">
@@ -273,6 +274,72 @@ button.kp:hover{transform:translateY(-3px);box-shadow:var(--sh),0 0 0 1.5px var(
 @media(max-width:1000px){.top{flex-wrap:wrap}.srch{max-width:none;flex-basis:100%}.flt{flex:1;flex-wrap:nowrap}.flt select{flex:1;max-width:none;font-size:13.5px;height:42px;padding:0 12px 0 28px;background-position:10px center}}
 @media(max-width:600px){.cell{font-size:15px;aspect-ratio:1.1}.cell small{display:none}.mx{gap:4px}}
 @media(prefers-reduced-motion:reduce){.cell,.dr,.scrim,#tip{transition:none}}
+
+/* t6: interactivity */
+.flt{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.flt select{height:46px;border:0;border-radius:999px;background:var(--card);box-shadow:var(--sh);padding:0 16px 0 34px;font:inherit;font-size:14.5px;color:var(--fg);max-width:16em;cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23646d67' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-position:14px center;background-repeat:no-repeat}
+.flt select:focus-visible{outline:2px solid var(--a600)}
+.flt .rnd{width:40px;height:40px}
+.fnote{display:inline-flex;gap:8px;align-items:center;margin:-12px 0 18px;padding:5px 12px;border-radius:999px;background:var(--soft);color:var(--text);font-size:13px;font-weight:600}
+.fnote.u{background:var(--card);color:var(--mf);font-weight:500;box-shadow:var(--sh)}
+.fnote button{border:0;background:none;color:inherit;cursor:pointer;font-weight:700;padding:0 2px}
+#tip{position:fixed;z-index:60;max-width:300px;padding:9px 13px;border-radius:12px;background:#121a14;color:#eef6f1;font-size:13px;line-height:1.5;pointer-events:none;opacity:0;transform:translateY(4px);transition:opacity .15s,transform .15s;box-shadow:0 10px 30px -12px rgb(0 0 0/.5)}
+#tip.on{opacity:1;transform:none}
+[data-tip]{cursor:help}
+.ib{display:inline-grid;place-items:center;width:17px;height:17px;border-radius:50%;font-size:11px;font-weight:700;color:var(--mf);box-shadow:inset 0 0 0 1.3px currentColor;margin-inline-start:6px;vertical-align:middle;cursor:help}
+.hero .ib,.swirl .ib{color:#b9d4c3}
+button.c{display:block;width:100%;text-align:inherit;border:0;font:inherit;color:inherit;cursor:pointer}
+button.kp{display:flex}
+button.c:focus-visible,.br.btn:focus-visible,.cell:focus-visible,.dot:focus-visible{outline:2px solid var(--a600);outline-offset:2px}
+button.kp:hover{transform:translateY(-3px);box-shadow:var(--sh),0 0 0 1.5px var(--a400)}button.kp{transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s}
+.kp .more{font-size:12.5px;color:var(--text);font-weight:600;margin-top:8px}
+.br.btn{border:0;background:none;padding:4px 6px;margin:-4px -6px;border-radius:10px;font:inherit;color:inherit;text-align:inherit;cursor:pointer;width:calc(100% + 12px)}
+.br.btn:hover{background:var(--muted)}
+.seg{display:inline-flex;padding:4px;border-radius:999px;background:var(--muted);gap:4px}
+.seg button{border:0;border-radius:999px;padding:6px 16px;background:none;font:inherit;font-size:14px;color:var(--mf);cursor:pointer;min-height:36px}
+.seg button[aria-pressed="true"]{background:var(--card);color:var(--fg);font-weight:600;box-shadow:var(--sh)}
+.mxw{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px;align-items:start}
+.mx{display:grid;grid-template-columns:2em repeat(5,minmax(0,1fr));gap:6px;direction:ltr}
+.mx .lab{display:grid;place-items:center;font-size:12.5px;color:var(--mf)}
+.cell{position:relative;aspect-ratio:1.45;border:0;border-radius:10px;font:inherit;font-size:19px;font-weight:700;cursor:pointer;transition:background-color .6s ease,color .6s ease,transform .2s}
+.cell:hover{transform:scale(1.05)}.cell[aria-pressed="true"]{box-shadow:0 0 0 3px var(--fg)}
+.cell small{position:absolute;top:4px;left:7px;font-size:10px;font-weight:500;opacity:.7}
+.ax-x{grid-column:2/-1;text-align:center;font-size:12.5px;color:var(--mf);margin-top:2px}
+.mxside{display:flex;flex-direction:column;gap:12px}
+.mxd{border-radius:16px;background:var(--muted);padding:14px 16px;font-size:14px;min-height:150px}
+.mxd h4{margin:0 0 6px;font-size:16px}.mxd p{margin:0 0 8px;color:var(--mf)}
+.mxd ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}.mxd li{display:flex;justify-content:space-between;gap:8px}
+.lvk{display:flex;flex-wrap:wrap;gap:10px 14px;font-size:12.5px;color:var(--mf)}.lvk i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-inline-end:5px;vertical-align:middle}
+.scrim{position:fixed;inset:0;z-index:40;background:rgb(10 14 11/.35);opacity:0;pointer-events:none;transition:opacity .25s}
+.scrim.on{opacity:1;pointer-events:auto}
+.dr{position:fixed;z-index:41;inset-block:14px;left:14px;width:min(460px,calc(100vw - 28px));overflow:auto;border-radius:24px;background:var(--card);box-shadow:0 30px 60px -20px rgb(0 0 0/.45);padding:24px 22px;transform:translateX(calc(-100% - 30px));transition:transform .4s cubic-bezier(.22,1,.36,1);visibility:hidden}
+.dr.on{transform:none;visibility:visible}
+.dr .x{position:absolute;top:16px;left:16px}
+.dr h3{margin:0 44px 4px 0;font-size:20px;line-height:1.3}.dr .axn{color:var(--text);font-size:13px;font-weight:600}
+.dr .big{font-size:52px;font-weight:600;line-height:1;margin:16px 0 6px;direction:ltr;text-align:right}
+.dr dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin:16px 0;font-size:14px}.dr dt{color:var(--mf)}.dr dd{margin:0}
+.dr .sec{margin-top:18px;padding-top:14px;border-top:1px solid var(--bd)}.dr .sec h4{margin:0 0 8px;font-size:14px;color:var(--mf);font-weight:600}
+.ev{display:flex;gap:10px;align-items:center;border-radius:12px;background:var(--muted);padding:9px 12px;font-size:13.5px;margin-bottom:6px}.ev b{flex:none;color:#765C9B;background:#EDE7F4;border-radius:8px;padding:1px 8px;font-size:12.5px}
+:root.dark .ev b{background:#2b2436;color:#c9b8e6}
+.cmp{position:relative;height:34px;border-radius:10px;background:var(--muted);margin-top:8px}
+.cmp span{position:absolute;inset-block:0;right:0;border-radius:10px}
+.cmp .ln{position:absolute;top:-5px;bottom:-5px;width:3px;border-radius:2px}
+.tlw{overflow-x:auto;padding-bottom:4px}
+.tl{position:relative;min-width:760px;height:112px;margin:6px 8px 0}
+.tl .rail{position:absolute;top:52px;inset-inline:0;height:4px;border-radius:4px;background:var(--bd)}
+.tl .prog{position:absolute;top:52px;right:0;height:4px;border-radius:4px;background:linear-gradient(270deg,var(--a400),var(--a))}
+.tl .mo{position:absolute;top:70px;transform:translateX(50%);font-size:12px;color:var(--faint)}
+.dot{position:absolute;top:44px;width:20px;height:20px;margin-right:-10px;border-radius:50%;border:3px solid var(--card);cursor:pointer;padding:0;transition:transform .2s;box-shadow:0 0 0 1.5px var(--bd)}
+.dot:hover,.dot[aria-pressed="true"]{transform:scale(1.35)}
+.dot.up{top:16px}.dot.up::after{content:"";position:absolute;left:50%;top:17px;width:2px;height:12px;background:var(--bd)}
+.tld{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;border-radius:16px;background:var(--muted);padding:14px 16px;margin-top:10px}
+.tld .dt{min-width:4.6em;text-align:center;border-radius:12px;background:var(--card);padding:6px 8px;font-weight:700;line-height:1.2;box-shadow:var(--sh)}.tld .dt small{display:block;font-weight:500;color:var(--mf);font-size:12px}
+.tld h4{margin:0 0 3px;font-size:16px}.tld p{margin:0;color:var(--mf);font-size:14px}
+.tlk{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12.5px;color:var(--mf);margin-top:10px}.tlk i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:6px;vertical-align:middle}
+@media(max-width:1280px){.mxw{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1000px){.top{flex-wrap:wrap}.srch{max-width:none;flex-basis:100%}.flt{flex:1;flex-wrap:nowrap}.flt select{flex:1;max-width:none;font-size:13.5px;height:42px;padding:0 12px 0 28px;background-position:10px center}}
+@media(max-width:600px){.cell{font-size:15px;aspect-ratio:1.1}.cell small{display:none}.mx{gap:4px}}
+@media(prefers-reduced-motion:reduce){.cell,.dr,.scrim,#tip{transition:none}}
 </style>
 </head>
 <body>
@@ -286,6 +353,7 @@ button.kp:hover{transform:translateY(-3px);box-shadow:var(--sh),0 0 0 1.5px var(
 <header class="top">
 <form class="srch" role="search" onsubmit="return false"><label for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">ابحث في المؤشرات والجهات والمخاطر</label><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="ابحث في المؤشرات والجهات والمخاطر" autocomplete="off"></form>
 <div class="flt"><select id="fs" aria-label="القطاع"></select><select id="fe" aria-label="الجهة"></select><button class="rnd" id="fr" type="button" aria-label="إلغاء الفلتر" data-tip="إلغاء الفلتر وعرض الجامعة كاملة"><svg class="i" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg></button></div>
+<div class="flt"><select id="fs" aria-label="القطاع"></select><select id="fe" aria-label="الجهة"></select><button class="rnd" id="fr" type="button" aria-label="إلغاء الفلتر" data-tip="إلغاء الفلتر وعرض الجامعة كاملة"><svg class="i" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg></button></div>
 <h1>جامعة الملك خالد · الإدارة العامة للحوكمة والمخاطر والالتزام</h1>
 <button class="rnd" id="th" type="button" aria-label="تبديل الوضع الليلي"></button>
 </header>
@@ -293,6 +361,7 @@ button.kp:hover{transform:translateY(-3px);box-shadow:var(--sh),0 0 0 1.5px var(
 </div>
 </div>
 <nav class="tabs" id="nav2" aria-label="التنقل"></nav>
+<div id="tip" role="tooltip"></div><div class="scrim" id="scrim"></div><aside class="dr" id="dr" role="dialog" aria-modal="true" aria-labelledby="drt" aria-hidden="true"><button class="rnd x" id="drx" type="button" aria-label="إغلاق">✕</button><div id="drb"></div></aside>
 <div id="tip" role="tooltip"></div><div class="scrim" id="scrim"></div><aside class="dr" id="dr" role="dialog" aria-modal="true" aria-labelledby="drt" aria-hidden="true"><button class="rnd x" id="drx" type="button" aria-label="إغلاق">✕</button><div id="drb"></div></aside>
 <script>{
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -362,7 +431,7 @@ const stat=(t,v,n,h,tag,tp)=>`<article class="c stat s3${h?' hero':''}"><h4>${t}
 const bars=list=>`<div class="bars">${list.map(k=>{const i=K.indexOf(k);return `<button type="button" class="br btn" data-k="${i}"${tip('اضغط لعرض صيغة المؤشر وشواهده · خط الأساس '+k.b+'% · المستهدف '+k.t+'%')}><span>${esc(k.n)}</span><div class="tr">${k.a==null?'<span class="hatch"></span>':`<span class="x" style="width:${k.a}%"></span>`}<span class="b" style="right:calc(${k.b}% - 1px)"></span><span class="t" style="right:calc(${k.t}% - 2px)"></span></div>${k.a==null?'<span class="na">لم يُقَس</span>':`<b>${pct(k.a)}</b>`}</button>`}).join('')||'<p class="empty">لا نتائج مطابقة</p>'}</div><div class="key"><span><i style="background:var(--a)"></i>المحقق 2026</span><span><i style="background:var(--hatch)"></i>خط الأساس 2025</span><span><i style="background:var(--beige)"></i>المستهدف 2026</span><span>اضغط على أي مؤشر لتفاصيله</span></div>`;
 const kcard=k=>{const na=k.a==null,i=K.indexOf(k);return `<button type="button" class="c kp s4" data-k="${i}" aria-label="تفاصيل ${esc(k.n)}"><div class="top2"><h3>${esc(k.n)}</h3><span class="chip${na?' na':''}">${na?'لم يُقَس في 2026':'محقق'}</span></div><div class="v">${na?'—':pct(k.a)}</div><p class="d">${esc(k.d)}</p><div class="ft"><span>خط الأساس <b><bdi dir="ltr">${k.b}%</bdi></b></span><span>المستهدف <b><bdi dir="ltr">${k.t}%</bdi></b></span>${na?'':`<span>الفرق <b style="color:var(--text)"><bdi dir="ltr">+${pct(k.a-k.t)}</bdi></b></span>`}</div><span class="more">الصيغة والشواهد ←</span></button>`};
 const stack=(names,vals,cols,tot,what)=>tot?`<div class="stk">${vals.map((v,i)=>v?`<span${tip(names[i]+': '+v+' '+what+' ('+(v/tot*100).toFixed(1)+'%)')} style="width:${v/tot*100}%;background:${cols[i]}"></span>`:'').join('')}</div><div class="leg">${vals.map((v,i)=>`<div><span><i style="background:${cols[i]}"></i>${esc(names[i])}</span><b>${v} · ${(v/tot*100).toFixed(1)}%</b></div>`).join('')}</div>`:'<p class="empty">لا مخاطر في هذا النطاق</p>';
-const crit=()=>{const l=CR.filter(r=>(fe===''||r[0]==fe)&&(fs===''||ENT[r[0]][1]==fs)&&m(r[1]+ENT[r[0]][0]));return `<div class="rows">${l.map(r=>`<div class="row"><span class="cd"${tip('الدرجة قبل الضوابط ← بعدها')}>${r[2]} → ${r[3]}</span><span>${esc(r[1])}<small>${esc(ENT[r[0]][0])}</small></span><span class="pill${r[4]==='قيد التنفيذ'?' p':''}">${r[4]}</span></div>`).join('')||'<p class="empty">لا مخاطر حرجة متبقية في هذا النطاق</p>'}</div>`};
+const crit=()=>{const l=CR.filter(r=>(fe===''||r[0]==fe)&&(fs===''||ENT[r[0]][1]==fs)&&m(r[1]+ENT[r[0]][0]));return `<div class="rows">${l.map(r=>`<div class="row"><span class="cd"${tip('الدرجة قبل الضوابط ← بعدها')}><bdi>${r[3]}</bdi> ← <bdi>${r[2]}</bdi></span><span>${esc(r[1])}<small>${esc(ENT[r[0]][0])}</small></span><span class="pill${r[4]==='قيد التنفيذ'?' p':''}">${r[4]}</span></div>`).join('')||'<p class="empty">لا مخاطر حرجة متبقية في هذا النطاق</p>'}</div>`};
 const lvb=o=>{const mx=Math.max(1,...o.b,...o.a);return `<div class="lv">${[4,3,2,1,0].map(i=>`<div${tip(LV[i][0]+': '+o.b[i]+' قبل الضوابط و'+o.a[i]+' بعدها')}><span>${LV[i][0]}</span><span><em style="width:${o.b[i]/mx*100}%;background:${LV[i][1]};opacity:.4"></em><small>قبل: ${o.b[i]}</small></span><span><em style="width:${o.a[i]/mx*100}%;background:${LV[i][1]}"></em><small>بعد: ${o.a[i]}</small></span></div>`).join('')}</div>`};
 const hb=o=>{const l=Object.entries(o.ent).map(([k,v])=>[ENT[k][0],v]).filter(e=>m(e[0])).sort((a,b)=>b[1]-a[1]).slice(0,11);const mx=l.length?l[0][1]:1;return `<div class="hb">${l.map(e=>`<div${tip(e[0]+': '+e[1]+' خطراً في السجل الموحد')}><span>${esc(e[0])}</span><em style="width:${e[1]/mx*100}%"></em><b>${e[1]}</b></div>`).join('')||'<p class="empty">لا نتائج مطابقة</p>'}</div>`};
 const fact=(v,p,s,tp)=>`<article class="c fact ${s||'s3'}"${tip(tp)}><div class="v">${v}</div><p>${p}</p></article>`;
@@ -399,7 +468,7 @@ const closeDr=()=>{document.getElementById('dr').classList.remove('on');document
 const R={
 overview:()=>{const o=agg(rowsF()),s=o.s26,due=s.reduce((a,b)=>a+b,0),ok=s[0]+s[1],p=due?ok/due*100:0;
 return head('8 من 9 مؤشرات أداء محققة في 2026م','تجاوزت المؤشرات الثمانية المقيسة مستهدفاتها، ولم يُحتسب بعد مؤشر جاهزية نماذج BIA لأن تسليم النماذج من الجهات لم يكتمل.',1)+
-`<div class="grid view">${stat('المؤشرات المحققة','8 / 9','مؤشر واحد يُحتسب عند اكتمال التسليم',1,0,'المؤشرات التسعة على مستوى الجامعة في بطاقات 2026م، ولا تتغير بالفلتر.')}${stat('المخاطر المسجلة',o.n,fLabel()?'في '+esc(fLabel()):'في السجل الموحد لـ 38 جهة',0,0,'عدد المخاطر في سجل المخاطر الموحد بعد تعبئة الجهات لسجلاتها.')}${stat('المخاطر المصعّدة',o.esc,'إلى السجل المؤسسي',0,0,'المخاطر التي استوفت معايير التصعيد الستة (KKU-GRC-STD-012) ورُفعت إلى السجل المؤسسي.')}${stat('المخاطر الحرجة',`${o.b[4]} → ${o.a[4]}`,'قبل الضوابط ← بعدها',0,o.b[4]?`<bdi dir="ltr">−${Math.round((1-o.a[4]/o.b[4])*100)}%</bdi>`:'','المخاطر بدرجة 20 إلى 25. يُعاد تقييمها بعد احتساب أثر الضوابط القائمة (الخطر المتبقي).')}
+`<div class="grid view">${stat('المؤشرات المحققة','<span dir="rtl" style="unicode-bidi:isolate">8 <span style="font-size:.5em;font-weight:500">من</span> 9</span>','مؤشر واحد يُحتسب عند اكتمال التسليم',1,0,'المؤشرات التسعة على مستوى الجامعة في بطاقات 2026م، ولا تتغير بالفلتر.')}${stat('المخاطر المسجلة',o.n,fLabel()?'في '+esc(fLabel()):'في السجل الموحد لـ 38 جهة',0,0,'عدد المخاطر في سجل المخاطر الموحد بعد تعبئة الجهات لسجلاتها.')}${stat('المخاطر المصعّدة',o.esc,'إلى السجل المؤسسي',0,0,'المخاطر التي استوفت معايير التصعيد الستة (KKU-GRC-STD-012) ورُفعت إلى السجل المؤسسي.')}${stat('المخاطر الحرجة',`<bdi>${o.a[4]}</bdi> ← <bdi>${o.b[4]}</bdi>`,'قبل الضوابط ← بعدها',0,o.b[4]?`↓ <bdi>${Math.round((1-o.a[4]/o.b[4])*100)}%</bdi>`:'','المخاطر بدرجة 20 إلى 25. يُعاد تقييمها بعد احتساب أثر الضوابط القائمة (الخطر المتبقي).')}
 <section class="c s8"><h3>المحقق مقابل المستهدف</h3><p class="s">المؤشرات التسعة في بطاقات 2026م</p>${bars(K.filter(k=>m(k.n)))}</section>
 <section class="c s4 swirl"><h3 style="color:#eef6f1">حالة خطط 2026${ib('خطط المعالجة التي يحل موعدها في 2026م: المكتملة وقيد التنفيذ ÷ إجمالي المستحقة. قيمة أولية تُحدَّث بنهاية العام.')}</h3><p class="s" style="color:#b9d4c3">${due} خطة يحل موعدها في 2026م</p><div style="font-size:52px;font-weight:600;line-height:1;direction:ltr;text-align:right">${due?pct(p):'—'}</div><p style="color:#cfe6d7;margin:10px 0 0">مكتملة أو قيد التنفيذ: ${s[1]} مكتملة و${s[0]} قيد التنفيذ، و${s[2]} لم تبدأ${s[3]?`، و${s[3]} متوقفة`:''}.</p><div class="meter"><i style="width:${p}%"></i></div></section>
 ${timeline()}
